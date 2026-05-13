@@ -46,17 +46,22 @@ export default function CommentCount({ postId }: CommentCountProps) {
           display: inline-flex;
           align-items: center;
           gap: 0.375rem;
-          padding: 0.25rem 0.75rem;
-          background: #F2F3F3;
-          color: #545B64;
+          padding: 0.375rem 0.875rem;
+          background: #FF9900;
+          color: white;
           border-radius: 9999px;
-          font-size: 0.875rem;
-          font-weight: 500;
+          font-size: 0.8125rem;
+          font-weight: 600;
+          transition: background-color 0.2s ease;
+        }
+
+        .comment-count-badge:hover {
+          background: #146EB4;
         }
 
         .comment-icon {
-          width: 1rem;
-          height: 1rem;
+          width: 0.875rem;
+          height: 0.875rem;
         }
       `}</style>
       <svg
@@ -73,7 +78,7 @@ export default function CommentCount({ postId }: CommentCountProps) {
           d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
         />
       </svg>
-      {count} {count === 1 ? 'comment' : 'comments'}
+      {count}
     </span>
   );
 }
